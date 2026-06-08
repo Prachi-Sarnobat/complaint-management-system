@@ -1,0 +1,10 @@
+from django.shortcuts import render
+
+def dashboard(request):
+    return render(request, 'dashboard.html')
+
+def create_ticket(request):
+    return render(request, 'create_ticket.html')
+
+def ticket_list(request):
+    return render(request, 'ticket_list.html')

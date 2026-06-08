@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="text-3xl font-bold mb-6">
+    All Tickets
+</h1>
+
+<table class="w-full bg-white shadow rounded-lg">
+    <thead>
+        <tr class="bg-gray-200">
+            <th class="p-3">ID</th>
+            <th class="p-3">Title</th>
+            <th class="p-3">Priority</th>
+            <th class="p-3">Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td class="p-3">1</td>
+            <td class="p-3">Login Issue</td>
+            <td class="p-3">High</td>
+            <td class="p-3">Open</td>
+        </tr>
+
+        <tr>
+            <td class="p-3">2</td>
+            <td class="p-3">Payment Failed</td>
+            <td class="p-3">Critical</td>
+            <td class="p-3">Resolved</td>
+        </tr>
+    </tbody>
+</table>
+
+{% endblock %}
